@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "english_name": "Baobab",
+    "yoruba_name": "Òrògbó",
+    "image_path": "assets/images/baobab.jpg",
+    "audio_path": "assets/audio/orogbo.mp3"
+  },
+  {
+    "id": "2",
+    "english_name": "Iroko",
+    "yoruba_name": "Ìrókò",
+    "image_path": "assets/images/iroko.jpg",
+    "audio_path": "assets/audio/iroko.mp3"
+  }
+]

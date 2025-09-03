@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416230997720",
+    "project_id": "eko-igi",
+    "storage_bucket": "eko-igi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416230997720:android:0144af7731d9864ba121ad",
+        "android_client_info": {
+          "package_name": "com.example.eko_igi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDRb0eSvnr4KxCtKKJjQtHLcAZmDzITpo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
